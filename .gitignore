@@ -1,0 +1,20 @@
+# ⚠️ RAHASIA — JANGAN PERNAH di-commit
+.env
+
+# Dependencies
+node_modules/
+
+# Data runtime (hasil trading, dibuat otomatis pas bot jalan)
+state.json
+trades.jsonl
+control.json
+bot.lock
+*.log
+
+# File CSV export (opsional, hapus baris ini kalau mau simpan data tes)
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
